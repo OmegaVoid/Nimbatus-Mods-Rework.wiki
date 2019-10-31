@@ -1,0 +1,1 @@
+Mods are created in JetBrains Rider or Visual Studio as .NET Framework 3.5 Class Libraries 
