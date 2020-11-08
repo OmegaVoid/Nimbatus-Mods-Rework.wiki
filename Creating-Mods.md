@@ -20,3 +20,8 @@ Next, add References to
 ```
 
 Now that your Project is set up, you can follow the [Plugin Development Guide in the BepInEx Documentation](https://bepinex.github.io/bepinex_docs/master/articles/dev_guide/plugin_tutorial/2_plugin_start.html)
+
+## Changing Game Code
+All Nimbatus-Mods mods should use XHarmony to patch existing Game Methods.
+
+To find out how to do things, use [dnSpy](https://github.com/dnSpy/dnSpy) or any similar Program to open `<NimbatusInstallFolder>\Windows64\Nimbatus_Data\Managed\Assembly-CSharp.dll` and explore the game code.
