@@ -11,6 +11,9 @@ Download the latest release and unzip it in `Nimbatus\Windows64`
 Then, go to the [BepInEx MonoMod Loader Releases](https://github.com/BepInEx/BepInEx.MonoMod.Loader/releases)
 Download the latest release and unzip it in `Nimbatus\Windows64`
 
+### Installing Nimbatus-Mods
+Download the latest release of Nimbatus-Mods and place the dll file in `<NimbatusInstallLocation>\Windows64\BepInEx\monomod`
+
 ### Installing Mods
 To install mods, place the dll files in `<NimbatusInstallLocation>\Windows64\BepInEx\plugins`
 
