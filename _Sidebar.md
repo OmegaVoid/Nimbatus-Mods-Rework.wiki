@@ -1,5 +1,3 @@
-[Home](Home)
-
-[Installing](Installing)
-
-[Creating Mods](Creating-Mods)
+* [Home](Home)
+* [Installing](Installing)
+* [Creating Mods](Creating-Mods)
