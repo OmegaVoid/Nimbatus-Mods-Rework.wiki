@@ -1,4 +1,3 @@
-Mods are created in JetBrains Rider or Visual Studio as .NET Framework 3.5 Class Libraries 
 # Creating Mods
 
 Make sure you followed the [Install Guide](Install) before continuing with this guide.
